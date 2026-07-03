@@ -1,0 +1,1 @@
+const p=new URLSearchParams(location.search);if(p.get("code"))document.getElementById("code").textContent=p.get("code");
